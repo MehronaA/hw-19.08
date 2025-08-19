@@ -9,14 +9,17 @@ try
     connection.Open();
     var cmd = "create table home(id serial primary key, firstname varchar(30), lastname varchar(30))";
     var create = new NpgsqlCommand(cmd, connection);
-    var cmd2 = "insert into home(id,firstname,lastname) values (Mehrona,Asoeva), (Hadisa, Mashrabova),(Sabrina, Alisherova);";
+    var cmd2 = "insert into home(firstname,lastname) values ('Mehrona','Asoeva'), ('Hadisa','Mashrabova'),('Sabrina', 'Alisherova');";
     var insert = new NpgsqlCommand(cmd2, connection);
-    var select = insert.ExecuteReader();
-    while (select.Read())
+    insert.ExecuteNonQuery();
+    var cmd3 = "select * from home";
+    var select = new NpgsqlCommand(cmd3, connection);
+    var reader = select.ExecuteReader();
+    while (reader.Read())
     {
-        var id = select.GetValue(0);
-        var firstname = select.GetValue(1);
-        var lastname = select.GetValue(2);
+        var id = reader.GetValue(0);
+        var firstname = reader.GetValue(1);
+        var lastname = reader.GetValue(2);
         Console.WriteLine($"{id}/t{firstname}/t{lastname}");
     }
 }

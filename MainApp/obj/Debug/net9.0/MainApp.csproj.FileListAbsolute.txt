@@ -17,3 +17,4 @@ C:\Users\Sohibjon\Desktop\lesson1\MainApp\obj\Debug\net9.0\refint\MainApp.dll
 C:\Users\Sohibjon\Desktop\lesson1\MainApp\obj\Debug\net9.0\MainApp.pdb
 C:\Users\Sohibjon\Desktop\lesson1\MainApp\obj\Debug\net9.0\MainApp.genruntimeconfig.cache
 C:\Users\Sohibjon\Desktop\lesson1\MainApp\obj\Debug\net9.0\ref\MainApp.dll
+C:\Users\Sohibjon\Desktop\lesson1\MainApp\obj\Debug\net9.0\MainApp.sourcelink.json
